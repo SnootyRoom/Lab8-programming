@@ -1,0 +1,2 @@
+C:/Visual Studio Code/Lab8-programming/build/CMakeFiles/ALL_BUILD.dir
+C:/Visual Studio Code/Lab8-programming/build/CMakeFiles/ZERO_CHECK.dir
