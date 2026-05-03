@@ -7,3 +7,9 @@ add_executable(publication_app
     Publication/Publication.cpp
     Publication/main.cpp
 )
+
+add_executable(animal_app
+    Animal/Animal.h
+    Animal/Animal.cpp
+    Animal/main.cpp
+)

@@ -22,6 +22,9 @@
 	"dependencies" : 
 	[
 		{
+			"id" : "animal_app::@6890427a1f51a3e7e1df"
+		},
+		{
 			"id" : "publication_app::@6890427a1f51a3e7e1df"
 		},
 		{
@@ -33,6 +36,9 @@
 	"name" : "ALL_BUILD",
 	"orderDependencies" : 
 	[
+		{
+			"id" : "animal_app::@6890427a1f51a3e7e1df"
+		},
 		{
 			"id" : "publication_app::@6890427a1f51a3e7e1df"
 		}
