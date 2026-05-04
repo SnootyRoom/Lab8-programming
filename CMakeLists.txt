@@ -13,3 +13,9 @@ add_executable(animal_app
     Animal/Animal.cpp
     Animal/main.cpp
 )
+
+add_executable(shape_app
+    Shape/Shape.h
+    Shape/Shape.cpp
+    Shape/main.cpp
+)

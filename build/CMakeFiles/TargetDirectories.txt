@@ -1,4 +1,5 @@
 C:/Visual Studio Code/Lab8-programming/build/CMakeFiles/publication_app.dir
 C:/Visual Studio Code/Lab8-programming/build/CMakeFiles/animal_app.dir
+C:/Visual Studio Code/Lab8-programming/build/CMakeFiles/shape_app.dir
 C:/Visual Studio Code/Lab8-programming/build/CMakeFiles/ALL_BUILD.dir
 C:/Visual Studio Code/Lab8-programming/build/CMakeFiles/ZERO_CHECK.dir

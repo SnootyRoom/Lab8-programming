@@ -19,7 +19,8 @@
 						0,
 						1,
 						2,
-						3
+						3,
+						4
 					]
 				}
 			],
@@ -37,7 +38,8 @@
 						0,
 						1,
 						2,
-						3
+						3,
+						4
 					]
 				}
 			],
@@ -46,7 +48,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-ALL_BUILD-Debug-38f46d4f3e87f1437798.json",
+					"jsonFile" : "target-ALL_BUILD-Debug-a9ee587d1325e1ae4576.json",
 					"name" : "ALL_BUILD",
 					"projectIndex" : 0
 				},
@@ -70,6 +72,13 @@
 					"jsonFile" : "target-publication_app-Debug-b1b641c5769b6ef9b181.json",
 					"name" : "publication_app",
 					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_app::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_app-Debug-92e97a2897cb522603dc.json",
+					"name" : "shape_app",
+					"projectIndex" : 0
 				}
 			]
 		},
@@ -91,7 +100,8 @@
 						0,
 						1,
 						2,
-						3
+						3,
+						4
 					]
 				}
 			],
@@ -109,7 +119,8 @@
 						0,
 						1,
 						2,
-						3
+						3,
+						4
 					]
 				}
 			],
@@ -118,7 +129,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-ALL_BUILD-Release-38f46d4f3e87f1437798.json",
+					"jsonFile" : "target-ALL_BUILD-Release-a9ee587d1325e1ae4576.json",
 					"name" : "ALL_BUILD",
 					"projectIndex" : 0
 				},
@@ -142,6 +153,13 @@
 					"jsonFile" : "target-publication_app-Release-5a7520d708714ca3d6bb.json",
 					"name" : "publication_app",
 					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_app::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_app-Release-fc60d04b408f335c6464.json",
+					"name" : "shape_app",
+					"projectIndex" : 0
 				}
 			]
 		},
@@ -163,7 +181,8 @@
 						0,
 						1,
 						2,
-						3
+						3,
+						4
 					]
 				}
 			],
@@ -181,7 +200,8 @@
 						0,
 						1,
 						2,
-						3
+						3,
+						4
 					]
 				}
 			],
@@ -190,7 +210,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-ALL_BUILD-MinSizeRel-38f46d4f3e87f1437798.json",
+					"jsonFile" : "target-ALL_BUILD-MinSizeRel-a9ee587d1325e1ae4576.json",
 					"name" : "ALL_BUILD",
 					"projectIndex" : 0
 				},
@@ -214,6 +234,13 @@
 					"jsonFile" : "target-publication_app-MinSizeRel-430083125beec74d66b1.json",
 					"name" : "publication_app",
 					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_app::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_app-MinSizeRel-ac723bf193d828255cce.json",
+					"name" : "shape_app",
+					"projectIndex" : 0
 				}
 			]
 		},
@@ -235,7 +262,8 @@
 						0,
 						1,
 						2,
-						3
+						3,
+						4
 					]
 				}
 			],
@@ -253,7 +281,8 @@
 						0,
 						1,
 						2,
-						3
+						3,
+						4
 					]
 				}
 			],
@@ -262,7 +291,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-ALL_BUILD-RelWithDebInfo-38f46d4f3e87f1437798.json",
+					"jsonFile" : "target-ALL_BUILD-RelWithDebInfo-a9ee587d1325e1ae4576.json",
 					"name" : "ALL_BUILD",
 					"projectIndex" : 0
 				},
@@ -285,6 +314,13 @@
 					"id" : "publication_app::@6890427a1f51a3e7e1df",
 					"jsonFile" : "target-publication_app-RelWithDebInfo-b86a7e873d958ae5b7a8.json",
 					"name" : "publication_app",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shape_app::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shape_app-RelWithDebInfo-9eebf9a04b8681411c21.json",
+					"name" : "shape_app",
 					"projectIndex" : 0
 				}
 			]

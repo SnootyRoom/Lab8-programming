@@ -182,6 +182,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <Project>{007366D1-76AE-3223-B371-F2EC701972D2}</Project>
       <Name>publication_app</Name>
     </ProjectReference>
+    <ProjectReference Include="C:\Visual Studio Code\Lab8-programming\build\shape_app.vcxproj">
+      <Project>{B0718945-543B-3395-ADDA-55E866DFD766}</Project>
+      <Name>shape_app</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
