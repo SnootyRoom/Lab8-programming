@@ -19,3 +19,9 @@ add_executable(shape_app
     Shape/Shape.cpp
     Shape/main.cpp
 )
+
+add_executable(character_app
+    Character/Character.h
+    Character/Character.cpp
+    Character/main.cpp
+)

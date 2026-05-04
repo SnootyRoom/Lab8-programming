@@ -178,6 +178,10 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <Project>{66DC36FD-C2DC-37C4-8F3E-AF473514A79E}</Project>
       <Name>animal_app</Name>
     </ProjectReference>
+    <ProjectReference Include="C:\Visual Studio Code\Lab8-programming\build\character_app.vcxproj">
+      <Project>{CD969975-0120-3059-99B9-CE15A1A99AB2}</Project>
+      <Name>character_app</Name>
+    </ProjectReference>
     <ProjectReference Include="C:\Visual Studio Code\Lab8-programming\build\publication_app.vcxproj">
       <Project>{007366D1-76AE-3223-B371-F2EC701972D2}</Project>
       <Name>publication_app</Name>
